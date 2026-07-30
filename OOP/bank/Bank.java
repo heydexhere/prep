@@ -11,6 +11,13 @@ public class Bank {
          */
         Account savings = new SavingsAccount();
         Account current = new CurrentAccount();
+        /*
+         * - Just like an abstract class, an INTERFACE can be used as a Reference Type
+         * to point to any of its implementing classes.
+         * - However, just like abstract classes, you CANNOT instantiate an interface
+         * directly
+         * (i.e., `new MyInterface()` is illegal and won't compile).
+         */
 
         savings.deposit(100);
         current.deposit(100);
