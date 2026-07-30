@@ -1,0 +1,2 @@
+Interface basics - https://notebook.zohopublic.in/public/notes/u3i1s033d318172e442b8b8f242767b93776c
+Lambda & functional interfaces - https://notebook.zohopublic.in/public/notes/u3i1sa79b68153abe44d5aa93cc1d5b9f4dd9

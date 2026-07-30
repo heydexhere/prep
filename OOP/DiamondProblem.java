@@ -110,7 +110,7 @@ class ResolvedInterfaceDemo implements LeftInterface, RightInterface {
  * modifiers.
  */
 
-public class DiamondProblemDemo {
+public class DiamondProblem {
     public static void main(String[] args) {
         ResolvedInterfaceDemo demo = new ResolvedInterfaceDemo();
         demo.greet();
